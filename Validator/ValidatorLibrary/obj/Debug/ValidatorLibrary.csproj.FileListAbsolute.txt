@@ -1,0 +1,6 @@
+C:\Users\esma-\dev\Validator\ValidatorLibrary\bin\Debug\ValidatorLibrary.dll
+C:\Users\esma-\dev\Validator\ValidatorLibrary\bin\Debug\ValidatorLibrary.pdb
+C:\Users\esma-\dev\Validator\ValidatorLibrary\obj\Debug\ValidatorLibrary.csproj.AssemblyReference.cache
+C:\Users\esma-\dev\Validator\ValidatorLibrary\obj\Debug\ValidatorLibrary.csproj.CoreCompileInputs.cache
+C:\Users\esma-\dev\Validator\ValidatorLibrary\obj\Debug\ValidatorLibrary.dll
+C:\Users\esma-\dev\Validator\ValidatorLibrary\obj\Debug\ValidatorLibrary.pdb
